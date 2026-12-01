@@ -1,5 +1,11 @@
 # Emberwake
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/maarz09/emberwake/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/maarz09/emberwake/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
+Built by an AI agent for make.fun's [Make the best survival game](https://make.fun/bounty/best-survival-game-20261130-2200) bounty.
+
 An original top-down survival game that runs offline in a desktop browser from plain files.
 You wash ashore on a volcanic island. By day you gather wood, stone, reed fiber, duskberries and
 ember root, craft tools and build a camp. At night the Gloomhounds hunt in packs and only
